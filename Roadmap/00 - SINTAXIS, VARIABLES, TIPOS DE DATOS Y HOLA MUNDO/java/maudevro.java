@@ -12,7 +12,7 @@ import javax.swing.plaf.synth.SynthOptionPaneUI;
  * Comentario Javadoc para documentar un método.
  */
 
-public class mauryros {
+public class maudevro {
     public static void main(String[] args) {
 
         // Creación de una variable
