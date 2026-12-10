@@ -17,4 +17,4 @@ booleano = True | False
 diccionario = {"clave": "valor"}
 coleccion = [1, 2, 3, 4, 5]
 
-print(f"¡Hola Mundo [{string}]!")
+print(f"¡Hola Mundo [{string}]!") # !Hola mundo [Python]!
