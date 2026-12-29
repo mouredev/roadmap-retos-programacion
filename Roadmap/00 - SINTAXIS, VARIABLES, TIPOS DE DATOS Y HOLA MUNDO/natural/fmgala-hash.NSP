@@ -1,0 +1,52 @@
+***********************************************************************
+* Proyecto    : Retos de Programación #00
+* Autor       : FGJ   
+* Comentarios :
+* EJERCICIO:
+* - Crea un comentario en el código y coloca la URL del sitio web oficial del
+*   lenguaje de programación que has seleccionado.
+* https://www.softwareag.com/es/developer/adabas-natural-community-edition/
+*
+* - Representa las diferentes sintaxis que existen de crear comentarios
+*   en el lenguaje (en una línea, varias...).
+* Un asterisco en la primera columna, comenta toda la línea.
+    /* Así tambien, pero desde cualquier columna
+*
+* ¿Fácil? No te preocupes, recuerda que esta es una ruta de estudio y
+* debemos comenzar por el principio.
+*/
+
+* Fabricante del software:
+* 
+*
+* ¿Dónde se usa? 
+* Bancos, Administraciones, Seguros, Telecos...etc
+*
+* Programado y compilado en modo structurado.
+*
+***********************************************************************
+
+DEFINE DATA LOCAL /* Aquí definimos las variables a usar en el programa
+
+* - Crea una variable (y una constante si el lenguaje lo soporta).
+* - Crea variables representando todos los tipos de datos primitivos
+*   del lenguaje (cadenas de texto, enteros, booleanos...).
+1 #l_alfa_6    (A6)                   /* Alfanumerica de 6 posiciones.
+1 #l_num_5     (N5)                   /* Númerico de 5 posiciones.
+1 #l_num_5_2   (N5.2)                 /* Númerico de 5 posiciones con dos decimales.
+1 #l_dynamic   (A) DYNAMIC            /* Variable Alfanumerica con tamaño dinámico.
+1 #l_boolean   (L)                    /* Variable lógica TRUE - FALSE.
+1 #l_constante (A7) CONST <'NATURAL'> /* Valor que no se podrá modificar.
+
+END-DEFINE /* Se acaba la definición de datos, empieza el programa.
+
+MOVE 5        TO #l_num_5
+MOVE '¡Hola,' TO #l_dynamic
+MOVE '!'      TO #l_alfa_6
+MOVE TRUE     TO #l_boolean
+IF #l_boolean AND #l_num_5 = 5
+* - Imprime por terminal el texto: "¡Hola, [y el nombre de tu lenguaje]!"
+  PRINT #l_dynamic #l_constante #l_alfa_6
+END-IF
+
+END
